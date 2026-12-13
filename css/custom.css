@@ -1,0 +1,25 @@
+body {
+    background-color: #f3f3f3; /* gris medio */
+}
+
+.description-item {
+    border: 2px solid hsl(0, 0%, 82%);
+    border-radius: 10px;
+    padding: 16px;
+    height: 100%;
+    margin: 5px;
+}
+
+/* 1. Dale una altura fija al contenedor del carrusel */
+#carouselFotos .carousel-item {
+  height: 400px; /* Ajusta este valor a la altura que necesites */
+}
+
+/* 2. Haz que la imagen llene ese espacio sin deformarse */
+#carouselFotos .carousel-item img {
+  height: 100%;
+  width: 100%;
+  object-fit: contain; /* Recorta los sobrantes para llenar el espacio */
+  object-position: contain; /* Centra el recorte */
+}
+

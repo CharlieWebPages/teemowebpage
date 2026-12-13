@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>--- Teemo WebPage!! ----</title>
+    
+    <!-- scripts  -->
+     <script src="js/jquery.min.js"></script>  
+    <script src="js/bootstrap.bundle.min.js"></script>  
+    <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script> -->
+    
+    <!-- css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body style="padding-top: 10px;">
+<div class="container-fluid" >
+  <div class="row">
+    <!-- Columna A: 80% ancho (col-8 de 12) -->
+    <div class="col-8 mx-auto" style="margin-top: 0px;">
+
+      <!-- <div class="w-100 bg-white border rounded-3 p-2 d-flex justify-content-center align-items-center" style="margin-bottom: 8px; border-radius: 10px; border-color: #ccc;">
+        <h1 class="text-center mb-0 fw-bold">Teemoteo</h1>
+        <img src="assets/looking4love.png" alt="logo" class="ms-auto" style="width: 50px;">
+      </div> -->
+      <div class="w-100 bg-white border rounded-3 p-2 d-flex justify-content-center align-items-center position-relative" style="margin-bottom: 8px; border-radius: 10px; border-color: #ccc;">
+        <h1 class="text-center mb-0 fw-bold">Teemoteo</h1>
+        <a href="#" class="position-absolute end-0" style="width: 60px; right: 10px; top: 50%; transform: translateY(-40%);"><img src="assets/looking4love.png" style="width: 60px; alt="logo" >
+        </a>
+        </div>
+
+      <!-- barra carrusell -->
+      <div id="carouselFotos" class="carousel slide" data-bs-ride="carousel" style="background-color:black;">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselFotos" data-bs-slide-to="0" class="active"></button>
+          <button type="button" data-bs-target="#carouselFotos" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#carouselFotos" data-bs-slide-to="2"></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="assets/image1.png" class="d-block w-100" alt="Foto 1">
+          </div>
+          <div class="carousel-item">
+            <img src="assets/image2.png" class="d-block w-100" alt="Foto 2">
+          </div>
+          <div class="carousel-item">
+            <img src="assets/image3.png" class="d-block w-100" alt="Foto 3">
+          </div>
+          <div class="carousel-item">
+            <img src="assets/image4.png" class="d-block w-100" alt="Foto 3">
+          </div>
+          <div class="carousel-item">
+            <img src="assets/image5.png" class="d-block w-100" alt="Foto 3">
+          </div>
+          <div class="carousel-item">
+            <img src="assets/image6.png" class="d-block w-100" alt="Foto 3">
+          </div>
+          <div class="carousel-item">
+            <img src="assets/image7.png" class="d-block w-100" alt="Foto 3">
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselFotos" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselFotos" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>   
+      <!-- menu de botones -->
+      <div class = "card rounded-4" style="margin-top: 8px; margin-bottom: 8px;">
+        <nav class="w-100 bg-white border rounded-3 p-2 d-flex justify-content-center gap-3" style="border-radius: 10px; border-color: #ccc;">
+          <a href="#" class="btn btn-link text-decoration-none">Inicio</a>
+          <a href="#" class="btn btn-link text-decoration-none">Busco Novia</a>
+          <a href="#" class="btn btn-link text-decoration-none">Acerca de</a>
+          <a href="#" class="btn btn-link text-decoration-none">Contacto</a>
+        </nav>
+      </div>
+      <!-- barra carrusell -->
+      <!-- Rectángulo B: 500px de altura, ancho = contenedor -->      
+
+      <!-- Rectángulo D: 600px de altura -->
+      <div id="main-content" class="bg-light border" style="height:600px;">
+          <!-- aki el contenido -->
+
+          <div class="card rounded-4 p-4 p-md-6 shadow-sm">
+
+              <h3 class="fw-bold mb-4">Descripción</h3>
+
+              <div class="row g-3">
+
+                  <div class="col-6 col-md-4 mb-3">
+                      <div class="description-item">
+                          <small class="text-muted fw-bold">RAZA</small>
+                          <div class="fw-semibold mt-2">Mestizo Pastor Australiano/Border Collie</div>
+                      </div>
+                  </div>
+
+                  <div class="col-6 col-md-4 mb-3">
+                      <div class="description-item">
+                          <small class="text-muted fw-bold">NACIDO</small>
+                          <div class="fw-semibold mt-2">05/12/2022</div>
+                      </div>
+                  </div>
+
+                  <div class="col-6 col-md-4 mb-3">
+                      <div class="description-item">
+                          <small class="text-muted fw-bold">PESO</small>
+                          <div class="fw-semibold mt-2">24.5 kg</div>
+                      </div>
+                  </div>
+
+                  <div class="col-6 col-md-4 mb-3">
+                      <div class="description-item">
+                          <small class="text-muted fw-bold">COLOR</small>
+                          <div class="fw-semibold mt-2">
+                              Rojo mirlo, con heterocromía
+                          </div>
+                      </div>
+                  </div>
+
+                  <div class="col-6 col-md-4 mb-3">
+                      <div class="description-item">
+                          <small class="text-muted fw-bold">Vacunas</small>
+                          <div class="fw-semibold mt-2">
+                              Todas sus vacunas, hasta enero 2028.
+                          </div>
+                      </div>
+                  </div>
+
+                  <div class="col-6 col-md-4 mb-3">
+                      <div class="description-item">
+                          <small class="text-muted fw-bold">Microchip/Castrado</small>
+                          <div class="fw-semibold mt-2">
+                              No tiene Microchip. No esta castrado.
+                          </div>
+                      </div>
+                  </div>
+
+              </div>
+
+              <div class="rounded-3 p-3 mt-4" style="background-color: #fbefe4;">
+                  <div class="fw-semibold fs-3">Cuidados Especiales y Comportamiento</div>
+                  <p class="fw-semibold fs-4">Alimentación y salud digestiva</p>
+                  <p class="mb-0">
+                      Los cambios bruscos de alimentación le provocan diarrea extrema!.
+                      Presenta una alta sensibilidad digestiva. Actualmente consume croquetas Kirkland Adult Dog Lamb, Rice & 
+                      Vegetable Formula (costal verde) + aceite de oliva y un poco de pollo cocido o lata de hills presctiption diet. 
+                      En caso de ser necesario cambiar su alimento, la transición deberá realizarse poco a poco.
+                  </p>
+                  
+                  <p class="fw-semibold fs-4" style="margin-top: 10px;">Comportamiento</p>
+                  <p class="mb-0">
+                      Presenta miedo intenso a sonidos fuertes como disparos y truenos. Es necesario un espacio seguro y traquilo.
+                      Es generalmente dócil y sumiso con las personas, pero emocionado o exitado puede saltar, sin llegar a morder.
+                      Puede dar pequeños mordiscos a personas o infantes corriendo, por su adn de pastoreo. No es recomendado dejarlo solo 
+                      con niños.
+                      Es de naturaleza tranquila, convive muy bien con hembras, pero puede mostrar agresividad hacia otros machos  
+                      especialmente no castrados.
+                  </p>
+
+                  <p class="fw-semibold fs-4" style="margin-top: 10px;">Hábitos y estilo de vida</p>
+                  <p class="mb-0">
+                      Está acostumbrado a vivir y dormir dentro de un departamento, siguiendo una rutina de tres paseos diarios.
+                      Cuenta con un alto nivel de adiestramiento y responde adecuadamente a las órdenes. Sin embargo, no sabe 
+                      identificar los peligros asociados a la circulación de automóviles. Por este motivo, debe permanecer siempre 
+                      con correa en zonas de tránsito vehicular.
+                      Se recomienda respetar su rutina diaria y proporcionarle suficiente actividad física y estimulación mental.
+                  </p>
+              </div>
+
+              <div class="p-4 p-md-6 shadow-sm">
+
+              <h3 class="fw-bold mb-4">Señas particulares</h3>
+              <ul>
+                <li>Heterocromía, ojo izquierdo cafe claro y derecho azul turquesa.</li>
+                <li>Mas de 5 tonos de cafe, desde claro hasta rojiso</li>
+                <li>Cola mocha desde nacimiento</li>
+                <li>Orejas usualmente levantadas.</li>
+                <li>Una cicatris de 1cm a un lado de su ombligo</li>
+              </ul>
+
+              <div class="row g-3">
+                <div class="col-4 mb-3">
+                      <div class="description-item">
+                          <div class="fw-semibold mt-2">
+                              foto 1..
+                          </div>
+                      </div>
+                </div>
+
+                <div class="col-4 mb-3">
+                      <div class="description-item">
+                          <div class="fw-semibold mt-2">
+                              foto 2..
+                          </div>
+                      </div>
+                </div>
+
+                <div class="col-4 mb-3">
+                      <div class="description-item">
+                          <div class="fw-semibold mt-2">
+                              foto 3..
+                          </div>
+                      </div>
+                </div>
+              </div>
+
+          </div>
+      </div>
+
+      <!-- <footer class="text-dark text-center py-4 mt-5""> -->
+      <footer class="text-dark text-center py-4 mt-5 position-relative">
+        
+
+       <div class="container">
+        <p class="fw-semibold mb-2">
+            Información, bienestar y cuidados
+        </p>
+
+        <p class="small text-dark mb-2">
+            Este sitio tiene como finalidad facilitar su cuidado y rastrearlo en caso de extravio.<br>
+            Página Diseñada y creada en Fedora Linux 45 (KDE Plasma Desktop Edition), con software 100% opensource y gratuito, sin AI.
+        </p>
+
+        <hr>
+
+        <p class="small mb-0">
+            © 2026-Dic-21 | Creado con cariño por su Kahu.
+        </p>
+    </div>
+</footer>
+          
+    </div>
+  </div>
+</div>
+
+<!-- jQuery y Bootstrap JS locales -->
+<script src="js/jquery-3.7.1.min.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>   
