@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logo 100% Open Source</title>
+  <style>
+    /* * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    } */
+
+    html, body {
+      width: 200px;
+      height: 200px;
+      overflow: hidden;
+      background: transparent;
+    }
+
+    .os-badge {
+      position: relative;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #1e293b 0%, #0f172a 75%);
+      border: 2px solid #10b981;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.35), inset 0 0 0 3px rgba(16, 185, 129, 0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      user-select: none;
+      overflow: hidden;
+    }
+
+    .os-ring-svg {
+      position: absolute;
+      inset: 0;
+      width: 200px;
+      height: 200px;
+      animation: os-spin 22s linear infinite;
+      pointer-events: none;
+    }
+
+    .os-badge:hover .os-ring-svg {
+      animation-play-state: paused;
+    }
+
+    .os-ring-text {
+      fill: #ecfdf5;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2.1px;
+      text-transform: uppercase;
+    }
+
+    .os-ring-dot {
+      fill: #34d399;
+    }
+
+    .os-center {
+      position: relative;
+      z-index: 2;
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 50% 35%, #ffffff 0%, #f1f5f9 100%);
+      border: 2.5px solid #10b981;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      padding: 10px;
+    }
+
+    .os-center img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .os-tux-fallback {
+      display: none;
+      width: 82px;
+      height: 82px;
+    }
+
+    @keyframes os-spin {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(360deg);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="os-badge" title="Hecho con software 100% Open Source">
+    <svg class="os-ring-svg" viewBox="0 0 200 200" aria-hidden="true">
+      <defs>
+        <path
+          id="os-circle-path"
+          d="M 100, 100 m -76, 0 a 76,76 0 1,1 152,0 a 76,76 0 1,1 -152,0"
+        />
+      </defs>
+      <circle cx="100" cy="100" r="93" fill="none" stroke="rgba(52, 211, 153, 0.22)" stroke-width="1" stroke-dasharray="3 4" />
+      <text class="os-ring-text">
+        <textPath href="#os-circle-path" startOffset="0%" textLength="464" lengthAdjust="spacing">
+          HECHO CON SOFTWARE 100% OPEN SOURCE •
+        </textPath>
+      </text>
+    </svg>
+
+    <div class="os-center">
+      <img
+        src="assets/icono_linux.png"
+        alt="Linux Tux"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+      />
+      <!-- Fallback visual mientras no exista assets/logo.png -->
+      <!-- <svg class="os-tux-fallback" viewBox="0 0 100 100" aria-label="Pingüino Tux">
+        <ellipse cx="50" cy="58" rx="28" ry="32" fill="#0f172a" />
+        <ellipse cx="50" cy="61" rx="19" ry="24" fill="#ffffff" />
+        <circle cx="50" cy="30" r="19" fill="#0f172a" />
+        <ellipse cx="43" cy="27" rx="4.5" ry="5.5" fill="#ffffff" />
+        <ellipse cx="57" cy="27" rx="4.5" ry="5.5" fill="#ffffff" />
+        <circle cx="44" cy="28" r="2.2" fill="#0f172a" />
+        <circle cx="56" cy="28" r="2.2" fill="#0f172a" />
+        <path d="M 42 35 Q 50 43 58 35 Q 50 31 42 35 Z" fill="#f59e0b" />
+        <ellipse cx="24" cy="56" rx="6" ry="14" transform="rotate(18 24 56)" fill="#0f172a" />
+        <ellipse cx="76" cy="56" rx="6" ry="14" transform="rotate(-18 76 56)" fill="#0f172a" />
+        <ellipse cx="37" cy="88" rx="10" ry="5" fill="#f59e0b" />
+        <ellipse cx="63" cy="88" rx="10" ry="5" fill="#f59e0b" />
+      </svg> -->
+    </div>
+  </div>
+</body>
+</html>
